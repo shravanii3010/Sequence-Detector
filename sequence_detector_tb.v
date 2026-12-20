@@ -28,19 +28,15 @@ module tb_seq_detector;
         repeat (2) @(negedge clk);
         rst = 0;
 
-        // Detect 101101
         send(1); send(0); send(1);
         send(1); send(0); send(1);
 
-        // Overlapping sequence test
         send(0); send(1); send(1);
         send(0); send(1);
 
-        // Incorrect sequence test
         send(1); send(0); send(0);
         send(1); send(0); send(1);
 
-        // Another valid sequence
         send(1); send(0); send(1);
         send(1); send(0); send(1);
 
